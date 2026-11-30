@@ -76,68 +76,63 @@ body {
 /* ================= ESTILOS DE HOME.HTML (PRINCIPAL) ================= */
 .body-home {
   min-height: 100vh;
-  padding: 20px;
-  animation: aparecerSuave 0.5s ease forwards;
+  animation: aparecerSuave 0.45s ease forwards;
 }
 
 @keyframes aparecerSuave {
-  from { opacity: 0; transform: translateY(8px); }
+  from { opacity: 0; transform: translateY(6px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
 .header-home {
-  max-width: 1000px;
-  margin: 0 auto 25px auto;
-  padding: 15px 20px;
-  border-bottom: 2px solid rgba(182, 90, 226, 0.3);
+  width: 100%;
+  background-color: #ffffff;
+  padding: 10px 20px;
+  border-bottom: 3px solid var(--morado-bell);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
+  gap: 15px;
 }
 
-.marca-titulo {
+.marca-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
+  text-decoration: none;
 }
 
-.marca-titulo h1 {
-  color: var(--rosa-bell);
-  font-size: 1.9rem;
-}
-
-.etiqueta-giro {
-  background-color: var(--verde-bell);
-  color: #ffffff;
-  font-size: 0.8rem;
-  font-weight: 600;
-  padding: 4px 12px;
-  border-radius: 20px;
-  letter-spacing: 0.8px;
-  text-transform: uppercase;
+.marca-logo img {
+  height: 58px;
+  width: auto;
+  max-width: 190px;
+  object-fit: contain;
+  display: block;
 }
 
 .btn-volver {
-  color: var(--rosa-bell);
+  color: var(--morado-oscuro);
+  background-color: #ffffff;
   text-decoration: none;
   font-size: 0.9rem;
-  padding: 8px 14px;
-  border: 1px solid rgba(223, 164, 184, 0.4);
+  font-weight: 600;
+  padding: 8px 16px;
+  border: 1.5px solid var(--rosa-bell);
   border-radius: 10px;
-  transition: background 0.2s ease;
+  transition: all 0.2s ease;
+  white-space: nowrap;
 }
 
 .btn-volver:hover {
-  background: rgba(182, 90, 226, 0.2);
+  background-color: var(--morado-bell);
+  color: #ffffff;
+  border-color: var(--morado-bell);
 }
 
 .contenedor-principal {
   max-width: 1000px;
-  margin: 0 auto;
-  background-color: var(--tarjeta-oscura);
+  margin: 30px auto;
   padding: 35px 20px;
+  background-color: var(--tarjeta-oscura);
   border-radius: 18px;
   border: 1px solid rgba(182, 90, 226, 0.35);
   text-align: center;
@@ -150,4 +145,25 @@ body {
 
 .contenedor-principal p {
   color: #d6cde0;
+}
+
+@media (max-width: 480px) {
+  .header-home {
+    padding: 8px 14px;
+  }
+
+  .marca-logo img {
+    height: 48px;
+    max-width: 150px;
+  }
+
+  .btn-volver {
+    padding: 6px 12px;
+    font-size: 0.82rem;
+  }
+
+  .contenedor-principal {
+    margin: 20px 14px;
+    padding: 25px 15px;
+  }
 }
